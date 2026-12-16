@@ -17,8 +17,8 @@ OILS_G = {
     "lemon": 1.20,
     "grapefruit": 1.80,
     "mint": 0.40,
-    "ginger": 1.00,
-    "cedarwood": 2.60,
+    "ginger": 1.40,
+    "cedarwood": 2.20,
     "sandalwood": 2.00,
     "incense": 1.00,
 }
@@ -28,9 +28,9 @@ BATCH_G = 50.00
 ENTRY_TEXT = (
     "Blue Hour at the Kitchen Table - 50 g, inspired-by, not Chanel's formula\n"
     "Weigh into a small glass: lemon 1.20 g, grapefruit 1.80 g, mint 0.40 g, "
-    "ginger 1.00 g, cedarwood 2.60 g, sandalwood 2.00 g, incense 1.00 g "
+    "ginger 1.40 g, cedarwood 2.20 g, sandalwood 2.00 g, incense 1.00 g "
     "(oils = 10.00 g). Stir 1 minute, rest 10 minutes so the mint settles, "
-    "then pour in 40.00 g perfumer's alcohol slowly, swirling. Funnel into "
+    "then pour in 40.00 g 95% perfumer's alcohol slowly, swirling. Funnel into "
     "a dark spray bottle; label the date.\n"
     "Macerate 14 days in a cool dark cupboard, shaking gently each morning. "
     "Chill overnight on day 14, coffee-filter, rest 2 days, then wear: "
